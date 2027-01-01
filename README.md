@@ -128,6 +128,9 @@ Each car object includes:
 
 ### Prerequisites
 - Node.js 18+ (npm or yarn)
+- Git installed
+- GitHub account with repository access
+- Vercel account (optional, for production deployment)
 
 ### Installation
 ```bash
@@ -145,6 +148,215 @@ npm run dev
 ```bash
 npm run build
 npm run start
+```
+
+---
+
+## 📤 Deployment Guide
+
+### Step 1: Commit Changes to Git
+
+#### Prerequisites
+- Git is configured with your name and email:
+```bash
+git config --global user.email "your-email@example.com"
+git config --global user.name "Your Name"
+```
+
+#### Commit Your Changes
+```bash
+# Navigate to project directory
+cd c:\Projects\Rematch_Drive\rematch-drive
+
+# Check git status
+git status
+
+# Stage all changes
+git add .
+
+# Commit with a descriptive message
+git commit -m "Your commit message describing the changes"
+# Example: git commit -m "Update logo styling and fix colors"
+
+# View commit history
+git log --oneline
+```
+
+#### Push to GitHub
+```bash
+# Push changes to main branch
+git push origin main
+
+# Verify push was successful
+git log --oneline -5
+```
+
+**Pro Tips:**
+- Always write clear, descriptive commit messages
+- Use present tense: "Add feature" not "Added feature"
+- Push regularly to avoid losing work
+- Check GitHub repo to confirm changes are there
+
+---
+
+### Step 2: Deploy to Vercel
+
+#### Option A: Automatic Deployment (Recommended)
+
+Once you push to GitHub, Vercel automatically deploys:
+
+1. **GitHub Repository Connected**
+   - Vercel automatically detects pushes to your repository
+   - No additional action needed
+
+2. **Monitor Deployment**
+   - Visit: `https://vercel.com/dashboard`
+   - Click your project name
+   - Watch the build progress
+   - Deployment typically completes in 1-2 minutes
+
+3. **Access Your Site**
+   - Production URL: `https://rematch-drive.vercel.app/`
+   - Changes are live once the build completes
+
+#### Option B: Manual Deployment via CLI
+
+If you prefer command-line deployment:
+
+1. **Install Vercel CLI** (first time only):
+```bash
+npm install -g vercel
+```
+
+2. **Login to Vercel**:
+```bash
+vercel login
+# Follow prompts to authenticate with GitHub
+```
+
+3. **Deploy Your Project**:
+```bash
+# Navigate to project directory
+cd c:\Projects\Rematch_Drive\rematch-drive
+
+# Deploy to production
+vercel --prod
+
+# Or for preview deployment (testing)
+vercel
+```
+
+4. **Verify Deployment**:
+```bash
+# Check deployment status
+vercel list
+```
+
+---
+
+### Typical Git + Vercel Workflow
+
+```bash
+# 1. Make changes to your code
+# (Edit files as needed)
+
+# 2. Check what changed
+git status
+
+# 3. Stage changes
+git add .
+
+# 4. Commit changes
+git commit -m "Describe your changes here"
+
+# 5. Push to GitHub
+git push origin main
+
+# 6. Vercel automatically deploys!
+# (Check https://rematch-drive.vercel.app/ in ~1-2 minutes)
+```
+
+---
+
+### Troubleshooting Deployments
+
+**Issue: Changes not showing on live site**
+- Solution 1: Hard refresh browser (Ctrl+Shift+R or Cmd+Shift+R)
+- Solution 2: Clear browser cache
+- Solution 3: Check Vercel deployment status at https://vercel.com/dashboard
+- Solution 4: Wait 2-3 minutes for build to complete
+
+**Issue: Build failed on Vercel**
+- Check build logs: Vercel Dashboard > Project > Deployments > failed build > View logs
+- Common causes: Missing dependencies, syntax errors, environment variables
+- Fix issue locally, commit, and push again
+
+**Issue: Git push rejected**
+- Ensure you have the latest changes: `git pull origin main`
+- Resolve any merge conflicts if needed
+- Try pushing again: `git push origin main`
+
+**Issue: Can't connect GitHub to Vercel**
+- Authorize Vercel: GitHub Settings > Applications > Vercel
+- Reconnect repository: Vercel Dashboard > Import Project
+
+---
+
+### Environment Variables (if needed in future)
+
+1. **Add to Local `.env.local`**:
+```bash
+NEXT_PUBLIC_API_URL=https://api.example.com
+DATABASE_URL=postgresql://...
+```
+
+2. **Add to Vercel Dashboard**:
+   - Project Settings > Environment Variables
+   - Add same variables
+   - Redeploy for changes to take effect
+
+---
+
+### Rollback to Previous Version
+
+If you need to revert to a previous deployment:
+
+```bash
+# View commit history
+git log --oneline
+
+# Revert to specific commit
+git revert <commit-hash>
+
+# Or reset to previous state
+git reset --hard <commit-hash>
+
+# Push the revert
+git push origin main
+
+# Vercel will automatically redeploy
+```
+
+---
+
+### Monitoring & Logs
+
+**Check Deployment Status**:
+- Vercel Dashboard: https://vercel.com/dashboard
+- Real-time build logs
+- Performance metrics
+- Error tracking
+
+**View Git History**:
+```bash
+# See last 10 commits
+git log --oneline -10
+
+# See specific file history
+git log --oneline -- filename.tsx
+
+# See detailed changes
+git show <commit-hash>
 ```
 
 ## 📸 Adding Your Own Content
