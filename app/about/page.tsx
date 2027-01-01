@@ -5,7 +5,7 @@ export default function AboutPage() {
     <div className="min-h-screen bg-rematch-bg">
       <section className="pt-24 pb-12 border-b border-rematch-border">
         <div className="max-w-4xl mx-auto px-4 md:px-8">
-          <h1 className="mb-6">About Rematch.Drive</h1>
+          <h1 className="mb-6">About TinyMotor</h1>
           <p className="text-xl text-rematch-secondary-text leading-relaxed">
             We&apos;re obsessed with two things: the precision of full-scale automotive detailing and the art of capturing those machines in miniature perfection.
           </p>
@@ -17,7 +17,7 @@ export default function AboutPage() {
           <div>
             <h2 className="text-3xl font-bold text-rematch-text mb-4">The Story</h2>
             <p className="text-rematch-secondary-text leading-relaxed mb-4">
-              Rematch.Drive started with a simple obsession: creating the finest miniature replicas of automotive legends. What began as a passion project evolved into a full-scale detailing operation, where every model gets the same precision treatment as full-size vehicles.
+              TinyMotor started with a simple obsession: creating the finest miniature replicas of automotive legends. What began as a passion project evolved into a full-scale detailing operation, where every model gets the same precision treatment as full-size vehicles.
             </p>
             <p className="text-rematch-secondary-text leading-relaxed">
               Each car in our collection tells a story of meticulous craftsmanship. From paint correction to ceramic coating application, we apply professional detailing techniques to scale models with microscopic attention to detail.
@@ -70,8 +70,8 @@ export default function AboutPage() {
           <p className="text-rematch-secondary-text mb-6">
             Interested in learning more about our collection, custom detailing services, or commission work? We&apos;d love to hear from you.
           </p>
-          <a href="mailto:hello@rematch.drive" className="button-primary inline-block">
-            hello@rematch.drive →
+          <a href="mailto:hello@TinyMotor" className="button-primary inline-block">
+            hello@TinyMotor →
           </a>
         </div>
       </section>
