@@ -8,12 +8,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        "rematch-bg": "#FFFFFF",
-        "rematch-secondary": "#F7F7F7",
-        "rematch-text": "#171717",
-        "rematch-secondary-text": "#737373",
-        "rematch-border": "#EAEAEA",
-        "rematch-accent": "#E53935",
+        "TinyMotor-bg": "#FFFFFF",
+        "TinyMotor-secondary": "#F7F7F7",
+        "TinyMotor-text": "#171717",
+        "TinyMotor-secondary-text": "#737373",
+        "TinyMotor-border": "#EAEAEA",
+        "TinyMotor-accent": "#E53935",
       },
       fontFamily: {
         "sans": ["Inter", "system-ui", "sans-serif"],
@@ -24,3 +24,4 @@ const config: Config = {
   plugins: [],
 };
 export default config;
+

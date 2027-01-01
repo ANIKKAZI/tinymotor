@@ -1,12 +1,12 @@
 # GITHUB SETUP INSTRUCTIONS
 
-Your Rematch.Drive project is now ready to push to GitHub!
+Your TinyMotor project is now ready to push to GitHub!
 
 ## Quick Setup (3 steps):
 
 ### 1. Create a GitHub Repository
 - Go to https://github.com/new
-- Repository name: `rematch-drive`
+- Repository name: `tinymotor`
 - Description: "Premium model car portfolio website - Showcasing hand-detailed scale models"
 - Choose Public or Private
 - **DO NOT** initialize with README, .gitignore, or license (we have these)
@@ -16,8 +16,8 @@ Your Rematch.Drive project is now ready to push to GitHub!
 Copy and paste these commands:
 
 ```bash
-cd C:\Projects\Rematch_Drive\rematch-drive
-git remote add origin https://github.com/YOUR_USERNAME/rematch-drive.git
+cd C:\Projects\TinyMotor_Drive\tinymotor
+git remote add origin https://github.com/YOUR_USERNAME/tinymotor.git
 git branch -M main
 git push -u origin main
 ```
@@ -25,19 +25,19 @@ git push -u origin main
 Replace `YOUR_USERNAME` with your GitHub username.
 
 ### 3. Done!
-Your code is now on GitHub! View it at: `https://github.com/YOUR_USERNAME/rematch-drive`
+Your code is now on GitHub! View it at: `https://github.com/YOUR_USERNAME/tinymotor`
 
 ---
 
 ## Local Git Status
 
-✅ **Git initialized** in: `C:\Projects\Rematch_Drive\rematch-drive`
+✅ **Git initialized** in: `C:\Projects\TinyMotor_Drive\tinymotor`
 ✅ **Initial commit created** with all project files
 ✅ **Ready to push** to GitHub
 
 ### Current Commits:
 ```
-84a380a (HEAD -> master) Initial commit: Rematch.Drive portfolio website
+84a380a (HEAD -> master) Initial commit: TinyMotor portfolio website
 ```
 
 ### Files Committed:
@@ -53,7 +53,7 @@ Your code is now on GitHub! View it at: `https://github.com/YOUR_USERNAME/rematc
 ## What's in the Repository
 
 ```
-rematch-drive/
+tinymotor/
 ├── app/                          # Next.js App Router pages
 │   ├── page.tsx                  # Home page
 │   ├── layout.tsx                # Root layout
@@ -89,8 +89,8 @@ rematch-drive/
 After cloning from GitHub:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/rematch-drive.git
-cd rematch-drive
+git clone https://github.com/YOUR_USERNAME/tinymotor.git
+cd tinymotor
 npm install
 npm run dev
 ```
@@ -164,3 +164,4 @@ git pull origin main
 **Questions?** Check the README.md file for complete project documentation.
 
 Good luck! 🚀
+

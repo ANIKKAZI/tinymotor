@@ -7,11 +7,11 @@ export default function FeaturedCollection() {
   const featured = cars.filter(car => car.featured);
 
   return (
-    <section className="section-padding bg-rematch-bg">
+    <section className="section-padding bg-TinyMotor-bg">
       <div className="max-w-7xl mx-auto">
         <div className="mb-16">
           <h2 className="mb-4">Featured Collection</h2>
-          <p className="text-lg text-rematch-secondary-text max-w-2xl">
+          <p className="text-lg text-TinyMotor-secondary-text max-w-2xl">
             A closer look at the machines we&apos;ve brought to life.
           </p>
         </div>
@@ -29,16 +29,16 @@ export default function FeaturedCollection() {
                 </div>
                 <div className="space-y-3">
                   <div>
-                    <p className="text-xs text-rematch-secondary-text uppercase tracking-widest mb-1">
+                    <p className="text-xs text-TinyMotor-secondary-text uppercase tracking-widest mb-1">
                       {car.manufacturer} • {car.scale}
                     </p>
-                    <h3 className="text-rematch-text">{car.name}</h3>
+                    <h3 className="text-TinyMotor-text">{car.name}</h3>
                   </div>
-                  <p className="text-sm text-rematch-secondary-text leading-relaxed">
+                  <p className="text-sm text-TinyMotor-secondary-text leading-relaxed">
                     {car.description}
                   </p>
                   <div className="pt-2">
-                    <span className="text-sm font-medium text-rematch-accent hover:text-rematch-text transition-colors">
+                    <span className="text-sm font-medium text-TinyMotor-accent hover:text-TinyMotor-text transition-colors">
                       View Details →
                     </span>
                   </div>
@@ -57,3 +57,4 @@ export default function FeaturedCollection() {
     </section>
   );
 }
+

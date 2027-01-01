@@ -29,11 +29,11 @@ export default function VideosPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-rematch-bg">
-      <section className="section-padding border-b border-rematch-border">
+    <div className="min-h-screen bg-TinyMotor-bg">
+      <section className="section-padding border-b border-TinyMotor-border">
         <div className="max-w-7xl mx-auto">
           <h1 className="mb-4">Video Showroom</h1>
-          <p className="text-lg text-rematch-secondary-text max-w-2xl">
+          <p className="text-lg text-TinyMotor-secondary-text max-w-2xl">
             Watch the craft: Behind-the-scenes detailing processes, macro photography, and the transformation of our collection.
           </p>
         </div>
@@ -44,7 +44,7 @@ export default function VideosPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {videos.map((video) => (
               <div key={video.id} className="card-hover group cursor-pointer">
-                <div className="relative h-48 mb-6 bg-rematch-border rounded-lg overflow-hidden group-hover:scale-105 transition-transform duration-500">
+                <div className="relative h-48 mb-6 bg-TinyMotor-border rounded-lg overflow-hidden group-hover:scale-105 transition-transform duration-500">
                   <img
                     src={video.thumbnail}
                     alt={video.title}
@@ -60,8 +60,8 @@ export default function VideosPage() {
                   </div>
                 </div>
                 <div>
-                  <h3 className="text-rematch-text mb-2">{video.title}</h3>
-                  <p className="text-sm text-rematch-secondary-text">
+                  <h3 className="text-TinyMotor-text mb-2">{video.title}</h3>
+                  <p className="text-sm text-TinyMotor-secondary-text">
                     {video.description}
                   </p>
                 </div>
@@ -72,9 +72,9 @@ export default function VideosPage() {
       </section>
 
       {/* Embedded Video Player Section */}
-      <section className="section-padding border-t border-rematch-border">
+      <section className="section-padding border-t border-TinyMotor-border">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-rematch-text mb-8">Featured: Detailing Process</h2>
+          <h2 className="text-3xl font-bold text-TinyMotor-text mb-8">Featured: Detailing Process</h2>
           <div className="relative w-full" style={{ paddingBottom: '56.25%', height: 0 }}>
             <iframe
               className="absolute top-0 left-0 w-full h-full rounded-lg"
@@ -83,10 +83,11 @@ export default function VideosPage() {
               allowFullScreen
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             />
-            <p className="mt-4 text-sm text-rematch-secondary-text">If the player is blocked by your browser, <a className="text-rematch-accent underline" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noreferrer">open the car video on YouTube</a>.</p>
+            <p className="mt-4 text-sm text-TinyMotor-secondary-text">If the player is blocked by your browser, <a className="text-TinyMotor-accent underline" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noreferrer">open the car video on YouTube</a>.</p>
           </div>
         </div>
       </section>
     </div>
   );
 }
+

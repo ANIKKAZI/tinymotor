@@ -42,11 +42,11 @@ export default function DetailingPage() {
   };
 
   return (
-    <div className="min-h-screen bg-rematch-bg">
-      <section className="section-padding border-b border-rematch-border">
+    <div className="min-h-screen bg-TinyMotor-bg">
+      <section className="section-padding border-b border-TinyMotor-border">
         <div className="max-w-7xl mx-auto">
           <h1 className="mb-4">Our Detailing Process</h1>
-          <p className="text-lg text-rematch-secondary-text max-w-2xl">
+          <p className="text-lg text-TinyMotor-secondary-text max-w-2xl">
             See the transformation. Drag the slider to explore the before and after of our most intricate detailing projects.
           </p>
         </div>
@@ -57,12 +57,12 @@ export default function DetailingPage() {
           {comparisons.map((comparison) => (
             <div key={comparison.id} className="space-y-6">
               <div>
-                <h2 className="text-2xl font-bold text-rematch-text mb-2">{comparison.title}</h2>
-                <p className="text-rematch-secondary-text">{comparison.description}</p>
+                <h2 className="text-2xl font-bold text-TinyMotor-text mb-2">{comparison.title}</h2>
+                <p className="text-TinyMotor-secondary-text">{comparison.description}</p>
               </div>
 
               {/* Before/After Slider */}
-              <div className="relative h-[360px] md:h-[500px] rounded-2xl overflow-hidden bg-rematch-bg-light group cursor-ew-resize">
+              <div className="relative h-[360px] md:h-[500px] rounded-2xl overflow-hidden bg-TinyMotor-bg-light group cursor-ew-resize">
                 {/* Before Image */}
                 <div className="absolute inset-0">
                   <img
@@ -86,10 +86,10 @@ export default function DetailingPage() {
 
                 {/* Slider Handle */}
                 <div
-                  className="absolute top-0 bottom-0 w-1 bg-rematch-accent"
+                  className="absolute top-0 bottom-0 w-1 bg-TinyMotor-accent"
                   style={{ left: `${beforeAfter[comparison.id]}%` }}
                 >
-                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-rematch-accent text-white px-3 py-2 rounded text-xs font-semibold whitespace-nowrap">
+                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-TinyMotor-accent text-white px-3 py-2 rounded text-xs font-semibold whitespace-nowrap">
                     {beforeAfter[comparison.id] > 50 ? 'AFTER' : 'BEFORE'}
                   </div>
                 </div>
@@ -118,9 +118,9 @@ export default function DetailingPage() {
       </section>
 
       {/* Process Section */}
-      <section className="section-padding border-t border-rematch-border bg-rematch-bg-light">
+      <section className="section-padding border-t border-TinyMotor-border bg-TinyMotor-bg-light">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl font-bold text-rematch-text mb-12">Our 4-Step Process</h2>
+          <h2 className="text-3xl font-bold text-TinyMotor-text mb-12">Our 4-Step Process</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
               { step: '01', title: 'Assessment', desc: 'Detailed inspection and paint depth measurement' },
@@ -129,9 +129,9 @@ export default function DetailingPage() {
               { step: '04', title: 'Protection', desc: 'Premium ceramic coating and final polish' },
             ].map((item) => (
               <div key={item.step} className="space-y-3">
-                <p className="text-4xl font-bold text-rematch-accent">{item.step}</p>
-                <h3 className="text-rematch-text font-semibold">{item.title}</h3>
-                <p className="text-sm text-rematch-secondary-text">{item.desc}</p>
+                <p className="text-4xl font-bold text-TinyMotor-accent">{item.step}</p>
+                <h3 className="text-TinyMotor-text font-semibold">{item.title}</h3>
+                <p className="text-sm text-TinyMotor-secondary-text">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -140,3 +140,4 @@ export default function DetailingPage() {
     </div>
   );
 }
+

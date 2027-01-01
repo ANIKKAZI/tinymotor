@@ -8,13 +8,13 @@ export default function Hero() {
           {/* Left Content */}
           <div className="space-y-8">
             <div className="space-y-4">
-              <p className="text-xs md:text-sm font-semibold text-rematch-secondary-text tracking-widest uppercase">
+              <p className="text-xs md:text-sm font-semibold text-TinyMotor-secondary-text tracking-widest uppercase">
                 THE ART OF AUTOMOTIVE DETAILING
               </p>
-              <h1 className="text-rematch-text">
-                Rematch<span className="text-rematch-accent">.</span>Drive
+              <h1 className="text-TinyMotor-text">
+                TinyMotor<span className="text-TinyMotor-accent">.</span>Drive
               </h1>
-              <p className="text-lg md:text-xl text-rematch-secondary-text leading-relaxed">
+              <p className="text-lg md:text-xl text-TinyMotor-secondary-text leading-relaxed">
                 A showcase of meticulously detailed model cars and the passion behind every finish.
               </p>
             </div>
@@ -42,3 +42,4 @@ export default function Hero() {
     </section>
   );
 }
+
