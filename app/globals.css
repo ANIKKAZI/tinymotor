@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+@import "tailwindcss";
+:root { --red:#E53935; --ink:#171717; --muted:#6b7280; --line:#e5e7eb; --soft:#f7f7f7; }
+* { box-sizing:border-box; } html { scroll-behavior:smooth; } body { margin:0; background:#fff; color:var(--ink); font-family:Inter,sans-serif; }
+h1,h2,h3,h4 { font-family:Manrope,sans-serif; } h1 { font-size:clamp(2.5rem,7vw,5rem); line-height:1.05; letter-spacing:-.04em; } h2 { font-size:clamp(2rem,4vw,3.25rem); line-height:1.1; letter-spacing:-.035em; }
+.section-padding { padding:5rem 1rem; } @media (min-width:768px){.section-padding{padding:7rem 1.5rem}} @media (min-width:1024px){.section-padding{padding:8rem 2rem}}
+.button-primary { display:inline-flex; align-items:center; justify-content:center; padding:.9rem 1.3rem; background:var(--red); color:#fff; border-radius:999px; font-weight:600; transition:.2s; } .button-primary:hover{background:#c92f2c;transform:translateY(-1px)}
+.button-secondary { display:inline-flex; align-items:center; justify-content:center; padding:.9rem 1.3rem; border:1px solid var(--line); border-radius:999px; font-weight:600; transition:.2s; } .button-secondary:hover{border-color:var(--ink);background:var(--soft)}
+.card-hover{transition:transform .25s,box-shadow .25s}.card-hover:hover{transform:translateY(-4px)} .text-rematch-accent{color:var(--red)} .text-rematch-text{color:var(--ink)} .text-rematch-secondary-text{color:var(--muted)} .border-rematch-border{border-color:var(--line)} .bg-rematch-bg{background:#fff} .bg-rematch-bg-light{background:var(--soft)} ::selection{background:var(--red);color:#fff}
