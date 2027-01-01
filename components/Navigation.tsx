@@ -12,8 +12,9 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
           <Link href="/" className="flex-shrink-0">
-            <div className="text-2xl font-bold font-geometric tracking-tight">
-              TinyMotor
+            <div className="text-2xl font-bold font-geometric tracking-tight flex items-center gap-1">
+              <span>Tiny</span>
+              <span className="text-red-600 font-light">Motor</span>
             </div>
           </Link>
 
