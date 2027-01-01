@@ -47,7 +47,7 @@ export default function Footer() {
 
         <div className="border-t border-rematch-border pt-8">
           <p className="text-sm text-rematch-secondary-text text-center">
-            © 2024 Rematch.Drive. All rights reserved.
+            © 2024 TinyMotor. All rights reserved.
           </p>
         </div>
       </div>

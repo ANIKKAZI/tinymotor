@@ -4,7 +4,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Rematch.Drive - Premium Model Car Detailing Showcase",
+  title: "TinyMotor - Premium Model Car Detailing Showcase",
   description: "Explore meticulously detailed miniature cars and the craftsmanship behind every finish.",
 };
 
