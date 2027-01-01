@@ -5,7 +5,7 @@ export default function AboutPage() {
     <div className="min-h-screen bg-TinyMotor-bg">
       <section className="pt-24 pb-12 border-b border-TinyMotor-border">
         <div className="max-w-4xl mx-auto px-4 md:px-8">
-          <h1 className="mb-6">About TinyMotor</h1>
+          <h1 className="mb-6">About MiniMotor</h1>
           <p className="text-xl text-TinyMotor-secondary-text leading-relaxed">
             We&apos;re obsessed with two things: the precision of full-scale automotive detailing and the art of capturing those machines in miniature perfection.
           </p>
@@ -17,7 +17,7 @@ export default function AboutPage() {
           <div>
             <h2 className="text-3xl font-bold text-TinyMotor-text mb-4">The Story</h2>
             <p className="text-TinyMotor-secondary-text leading-relaxed mb-4">
-              TinyMotor started with a simple obsession: creating the finest miniature replicas of automotive legends. What began as a passion project evolved into a full-scale detailing operation, where every model gets the same precision treatment as full-size vehicles.
+              MiniMotor started with a simple obsession: creating the finest miniature replicas of automotive legends. What began as a passion project evolved into a full-scale detailing operation, where every model gets the same precision treatment as full-size vehicles.
             </p>
             <p className="text-TinyMotor-secondary-text leading-relaxed">
               Each car in our collection tells a story of meticulous craftsmanship. From paint correction to ceramic coating application, we apply professional detailing techniques to scale models with microscopic attention to detail.

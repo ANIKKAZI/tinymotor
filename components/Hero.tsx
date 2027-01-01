@@ -12,7 +12,7 @@ export default function Hero() {
                 THE ART OF AUTOMOTIVE DETAILING
               </p>
               <h1 className="text-TinyMotor-text">
-                TinyMotor<span className="text-TinyMotor-accent">.</span>Drive
+                MiniMotor<span className="text-TinyMotor-accent">.</span>Drive
               </h1>
               <p className="text-lg md:text-xl text-TinyMotor-secondary-text leading-relaxed">
                 A showcase of meticulously detailed model cars and the passion behind every finish.

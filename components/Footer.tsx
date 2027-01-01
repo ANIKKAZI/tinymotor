@@ -8,7 +8,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="space-y-4">
             <div className="text-xl font-bold font-geometric">
-              TinyMotor
+              Mini<span className="text-red-600 font-light">Motor</span>
             </div>
             <p className="text-sm text-TinyMotor-secondary-text leading-relaxed">
               Showcasing meticulously detailed model cars and the passion behind every finish.
@@ -47,7 +47,7 @@ export default function Footer() {
 
         <div className="border-t border-TinyMotor-border pt-8">
           <p className="text-sm text-TinyMotor-secondary-text text-center">
-            © 2024 TinyMotor. All rights reserved.
+            © 2024 MiniMotor. All rights reserved.
           </p>
         </div>
       </div>

@@ -13,7 +13,7 @@ export default function Navigation() {
           {/* Logo */}
           <Link href="/" className="flex-shrink-0">
             <div className="text-2xl font-geometric tracking-tight flex items-center">
-              <span className="font-bold">Tiny</span>
+              <span className="font-bold">Mini</span>
               <span className="font-light text-red-600" style={{ fontWeight: 300 }}>Motor</span>
             </div>
           </Link>
