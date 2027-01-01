@@ -8,7 +8,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="space-y-4">
             <div className="text-xl font-bold font-geometric">
-              TinyMotor<span className="text-TinyMotor-accent">.</span>Drive
+              TinyMotor
             </div>
             <p className="text-sm text-TinyMotor-secondary-text leading-relaxed">
               Showcasing meticulously detailed model cars and the passion behind every finish.

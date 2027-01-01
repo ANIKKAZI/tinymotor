@@ -17,11 +17,11 @@ export default async function CarDetailPage({ params }: { params: Promise<{ id: 
   const related = cars.filter(c => c.id !== car.id).slice(0, 3);
 
   return (
-    <div className="min-h-screen bg-rematch-bg">
+    <div className="min-h-screen bg-tinymotor-bg">
       {/* Hero Section */}
       <section className="pt-24 pb-12">
         <div className="max-w-7xl mx-auto px-4 md:px-8">
-          <Link href="/collection" className="text-sm text-rematch-secondary-text hover:text-rematch-accent transition-colors mb-8 inline-block">
+          <Link href="/collection" className="text-sm text-tinymotor-secondary-text hover:text-tinymotor-accent transition-colors mb-8 inline-block">
             ← Back to Collection
           </Link>
           
@@ -38,29 +38,29 @@ export default async function CarDetailPage({ params }: { params: Promise<{ id: 
             {/* Details */}
             <div className="space-y-6">
               <div>
-                <p className="text-xs text-rematch-secondary-text uppercase tracking-widest mb-2">
+                <p className="text-xs text-tinymotor-secondary-text uppercase tracking-widest mb-2">
                   {car.manufacturer}
                 </p>
-                <h1 className="text-rematch-text">{car.name}</h1>
-                <p className="text-lg text-rematch-secondary-text mt-3">{car.description}</p>
+                <h1 className="text-tinymotor-text">{car.name}</h1>
+                <p className="text-lg text-tinymotor-secondary-text mt-3">{car.description}</p>
               </div>
 
-              <div className="border-t border-b border-rematch-border py-6 space-y-4">
+              <div className="border-t border-b border-tinymotor-border py-6 space-y-4">
                 <div>
-                  <p className="text-xs text-rematch-secondary-text uppercase tracking-widest mb-1">Scale</p>
-                  <p className="text-rematch-text font-medium">{car.scale}</p>
+                  <p className="text-xs text-tinymotor-secondary-text uppercase tracking-widest mb-1">Scale</p>
+                  <p className="text-tinymotor-text font-medium">{car.scale}</p>
                 </div>
                 <div>
-                  <p className="text-xs text-rematch-secondary-text uppercase tracking-widest mb-1">Finish</p>
-                  <p className="text-rematch-text font-medium">{car.finish}</p>
+                  <p className="text-xs text-tinymotor-secondary-text uppercase tracking-widest mb-1">Finish</p>
+                  <p className="text-tinymotor-text font-medium">{car.finish}</p>
                 </div>
                 <div>
-                  <p className="text-xs text-rematch-secondary-text uppercase tracking-widest mb-1">Details</p>
-                  <p className="text-rematch-text font-medium">{car.details}</p>
+                  <p className="text-xs text-tinymotor-secondary-text uppercase tracking-widest mb-1">Details</p>
+                  <p className="text-tinymotor-text font-medium">{car.details}</p>
                 </div>
               </div>
 
-              <p className="text-sm text-rematch-secondary-text leading-relaxed">
+              <p className="text-sm text-tinymotor-secondary-text leading-relaxed">
                 Hand-detailed with meticulous attention to precision. This model represents the pinnacle of miniature automotive craftsmanship, featuring every detail from the original design.
               </p>
             </div>
@@ -69,9 +69,9 @@ export default async function CarDetailPage({ params }: { params: Promise<{ id: 
       </section>
 
       {/* Related Cars */}
-      <section className="section-padding border-t border-rematch-border">
+      <section className="section-padding border-t border-tinymotor-border">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl font-bold text-rematch-text mb-10">Explore More</h2>
+          <h2 className="text-3xl font-bold text-tinymotor-text mb-10">Explore More</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {related.map((relatedCar) => (
               <Link key={relatedCar.id} href={`/collection/${relatedCar.id}`}>
@@ -84,10 +84,10 @@ export default async function CarDetailPage({ params }: { params: Promise<{ id: 
                     />
                   </div>
                   <div>
-                    <p className="text-xs text-rematch-secondary-text uppercase tracking-widest mb-1">
+                    <p className="text-xs text-tinymotor-secondary-text uppercase tracking-widest mb-1">
                       {relatedCar.manufacturer}
                     </p>
-                    <h3 className="text-rematch-text">{relatedCar.name}</h3>
+                    <h3 className="text-tinymotor-text">{relatedCar.name}</h3>
                   </div>
                 </div>
               </Link>
